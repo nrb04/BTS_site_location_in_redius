@@ -1,0 +1,17 @@
+# Ignore everything by default
+/*
+
+# Approved source files
+!/.gitignore
+!/app.py
+!/audit_database.py
+!/build_database.py
+!/build_database_v2.py
+!/export_results.py
+!/inspect_sources.py
+!/radius_search.py
+!/search_engine.py
+!/unmatch_boundery_bts.py
+!/update_bts.py
+!/backup/
+
